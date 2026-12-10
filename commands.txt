@@ -1,0 +1,5 @@
+pwd - Print working directory
+ls - List files
+mkdir - Create directory
+cd - Change directory
+touch - Create file
